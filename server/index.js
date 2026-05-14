@@ -128,3 +128,5 @@ app.listen(PORT, () => {
     console.warn("⚠ ANTHROPIC_API_KEY is not set — requests will fail");
   }
 });
+
+export default app;
